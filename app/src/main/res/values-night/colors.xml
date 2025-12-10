@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme colors -->
+    <color name="safe_primary">#BB86FC</color> <!-- Light Purple -->
+    <color name="safe_primary_variant">#3700B3</color> <!-- Deep Purple -->
+    <color name="safe_on_primary">#FFFFFF</color>
+
+    <color name="safe_secondary">#FFD700</color> <!-- Gold -->
+    <color name="safe_secondary_variant">#FFC107</color> <!-- Amber -->
+    <color name="safe_on_secondary">#000000</color>
+
+    <color name="safe_background">#121212</color> <!-- Very Dark Background -->
+    <color name="safe_surface">#1E1E1E</color> <!-- Dark Surface -->
+    <color name="safe_on_surface">#E1E1E1</color> <!-- Light Text -->
+    <color name="safe_error">#CF6679</color> <!-- Light Red for error -->
+</resources>

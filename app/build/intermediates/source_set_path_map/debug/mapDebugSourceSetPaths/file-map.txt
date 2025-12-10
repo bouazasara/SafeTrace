@@ -1,0 +1,64 @@
+com.safetrace.safetraceapp-jetified-fragment-ktx-1.6.2-0 C:\Users\Soheib\.gradle\caches\8.13\transforms\0e9d33d64fccb2fe7a962b4385eaa398\transformed\jetified-fragment-ktx-1.6.2\res
+com.safetrace.safetraceapp-jetified-lifecycle-viewmodel-ktx-2.10.0-1 C:\Users\Soheib\.gradle\caches\8.13\transforms\16a6ef0ad7aa717f7600020857b04dcc\transformed\jetified-lifecycle-viewmodel-ktx-2.10.0\res
+com.safetrace.safetraceapp-jetified-emoji2-views-helper-1.3.0-2 C:\Users\Soheib\.gradle\caches\8.13\transforms\17414e4f15d443592c221915366fec86\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.safetrace.safetraceapp-jetified-activity-1.8.0-3 C:\Users\Soheib\.gradle\caches\8.13\transforms\1a6330819ae1a561d1f4c46754e7a23f\transformed\jetified-activity-1.8.0\res
+com.safetrace.safetraceapp-jetified-window-1.0.0-4 C:\Users\Soheib\.gradle\caches\8.13\transforms\1c9014f8a4cee75332d424e03c9a075e\transformed\jetified-window-1.0.0\res
+com.safetrace.safetraceapp-jetified-lifecycle-process-2.10.0-5 C:\Users\Soheib\.gradle\caches\8.13\transforms\255cec491fbb32d5f9e0e4d6ba864982\transformed\jetified-lifecycle-process-2.10.0\res
+com.safetrace.safetraceapp-jetified-startup-runtime-1.1.1-6 C:\Users\Soheib\.gradle\caches\8.13\transforms\255f68e92fd21fef12f131bbd47ebf5c\transformed\jetified-startup-runtime-1.1.1\res
+com.safetrace.safetraceapp-jetified-viewpager2-1.0.0-7 C:\Users\Soheib\.gradle\caches\8.13\transforms\25c6a0aa22ffdd8c7f52d570d7b5d1d7\transformed\jetified-viewpager2-1.0.0\res
+com.safetrace.safetraceapp-material-1.13.0-8 C:\Users\Soheib\.gradle\caches\8.13\transforms\25cde32c5d0824a65c4126e0e4fb6ef0\transformed\material-1.13.0\res
+com.safetrace.safetraceapp-navigation-ui-ktx-2.9.6-9 C:\Users\Soheib\.gradle\caches\8.13\transforms\261b0faf03609bb5722e03a0504f61fc\transformed\navigation-ui-ktx-2.9.6\res
+com.safetrace.safetraceapp-jetified-play-services-base-18.5.0-10 C:\Users\Soheib\.gradle\caches\8.13\transforms\2c7a9b0da74a032e813a52af86af8af1\transformed\jetified-play-services-base-18.5.0\res
+com.safetrace.safetraceapp-jetified-camera-core-1.3.2-11 C:\Users\Soheib\.gradle\caches\8.13\transforms\2f2f35766202a1dff630fccce193a173\transformed\jetified-camera-core-1.3.2\res
+com.safetrace.safetraceapp-jetified-camera-lifecycle-1.3.2-12 C:\Users\Soheib\.gradle\caches\8.13\transforms\300b11b38d24a4a6bcbde4ce94a535d0\transformed\jetified-camera-lifecycle-1.3.2\res
+com.safetrace.safetraceapp-jetified-navigation-runtime-release-13 C:\Users\Soheib\.gradle\caches\8.13\transforms\316c89e1510dfd2227b6c6421925b9cf\transformed\jetified-navigation-runtime-release\res
+com.safetrace.safetraceapp-appcompat-1.7.1-14 C:\Users\Soheib\.gradle\caches\8.13\transforms\35345ffff6fb78ab2b62db2f55b04aaa\transformed\appcompat-1.7.1\res
+com.safetrace.safetraceapp-jetified-lifecycle-livedata-core-ktx-2.10.0-15 C:\Users\Soheib\.gradle\caches\8.13\transforms\37d8d4b6c6e31d1d90064f2a27a3b5ba\transformed\jetified-lifecycle-livedata-core-ktx-2.10.0\res
+com.safetrace.safetraceapp-jetified-lifecycle-viewmodel-16 C:\Users\Soheib\.gradle\caches\8.13\transforms\42ee3c85bc02eaba333acef3bc2d39a6\transformed\jetified-lifecycle-viewmodel\res
+com.safetrace.safetraceapp-jetified-navigation-common-release-17 C:\Users\Soheib\.gradle\caches\8.13\transforms\4683ab34220a2a339e1db6a705bb172c\transformed\jetified-navigation-common-release\res
+com.safetrace.safetraceapp-navigation-ui-2.9.6-18 C:\Users\Soheib\.gradle\caches\8.13\transforms\5be48eed0e379cd48cef81da7c2102a5\transformed\navigation-ui-2.9.6\res
+com.safetrace.safetraceapp-core-runtime-2.2.0-19 C:\Users\Soheib\.gradle\caches\8.13\transforms\5c5063b88638dc03bc8ff43ce0c68863\transformed\core-runtime-2.2.0\res
+com.safetrace.safetraceapp-jetified-core-ktx-1.17.0-20 C:\Users\Soheib\.gradle\caches\8.13\transforms\5caeea4674a8480b07e10004f9bb6ce3\transformed\jetified-core-ktx-1.17.0\res
+com.safetrace.safetraceapp-jetified-camera-extensions-1.3.2-21 C:\Users\Soheib\.gradle\caches\8.13\transforms\6049718eb147fa0655f4c13a577a6861\transformed\jetified-camera-extensions-1.3.2\res
+com.safetrace.safetraceapp-jetified-room-ktx-2.6.1-22 C:\Users\Soheib\.gradle\caches\8.13\transforms\64398fc78519998c7bf01febe42cc193\transformed\jetified-room-ktx-2.6.1\res
+com.safetrace.safetraceapp-navigation-fragment-ktx-2.9.6-23 C:\Users\Soheib\.gradle\caches\8.13\transforms\65e323ca9554e27a83b324acbd782f8b\transformed\navigation-fragment-ktx-2.9.6\res
+com.safetrace.safetraceapp-jetified-lifecycle-livedata-ktx-2.10.0-24 C:\Users\Soheib\.gradle\caches\8.13\transforms\6d280997b840c82a5eaa3171434f0a8b\transformed\jetified-lifecycle-livedata-ktx-2.10.0\res
+com.safetrace.safetraceapp-jetified-play-services-basement-18.4.0-25 C:\Users\Soheib\.gradle\caches\8.13\transforms\6e9781411292603f39356434d72b11d9\transformed\jetified-play-services-basement-18.4.0\res
+com.safetrace.safetraceapp-jetified-core-viewtree-1.0.0-26 C:\Users\Soheib\.gradle\caches\8.13\transforms\73583486a408109b4aaa38a183300378\transformed\jetified-core-viewtree-1.0.0\res
+com.safetrace.safetraceapp-constraintlayout-2.2.1-27 C:\Users\Soheib\.gradle\caches\8.13\transforms\76368a6238a62104c0375dc64739fe67\transformed\constraintlayout-2.2.1\res
+com.safetrace.safetraceapp-jetified-savedstate-28 C:\Users\Soheib\.gradle\caches\8.13\transforms\7776f27a0452a489209ad77b049b7050\transformed\jetified-savedstate\res
+com.safetrace.safetraceapp-jetified-camera-video-1.3.2-29 C:\Users\Soheib\.gradle\caches\8.13\transforms\78abd2d1292c7187de466f9beeee504c\transformed\jetified-camera-video-1.3.2\res
+com.safetrace.safetraceapp-transition-1.5.0-30 C:\Users\Soheib\.gradle\caches\8.13\transforms\78c783dfae18ddd14aa76a4567371367\transformed\transition-1.5.0\res
+com.safetrace.safetraceapp-jetified-lifecycle-runtime-31 C:\Users\Soheib\.gradle\caches\8.13\transforms\86850cc3645b44b7a4fcf4ed96a34919\transformed\jetified-lifecycle-runtime\res
+com.safetrace.safetraceapp-sqlite-framework-2.4.0-32 C:\Users\Soheib\.gradle\caches\8.13\transforms\8eb3618f37407194c315a7ca97c855d0\transformed\sqlite-framework-2.4.0\res
+com.safetrace.safetraceapp-jetified-camera-view-1.3.2-33 C:\Users\Soheib\.gradle\caches\8.13\transforms\97e73464f8f0b172a18bff2dad4b17f0\transformed\jetified-camera-view-1.3.2\res
+com.safetrace.safetraceapp-fragment-1.6.2-34 C:\Users\Soheib\.gradle\caches\8.13\transforms\9eb3dbdd1aec2c2f4118f35744755179\transformed\fragment-1.6.2\res
+com.safetrace.safetraceapp-drawerlayout-1.1.1-35 C:\Users\Soheib\.gradle\caches\8.13\transforms\a320c2437c1597f0fba1d403e1fd6696\transformed\drawerlayout-1.1.1\res
+com.safetrace.safetraceapp-sqlite-2.4.0-36 C:\Users\Soheib\.gradle\caches\8.13\transforms\a434956abb13df679dbab842ff65a732\transformed\sqlite-2.4.0\res
+com.safetrace.safetraceapp-slidingpanelayout-1.2.0-37 C:\Users\Soheib\.gradle\caches\8.13\transforms\a9f752bd03b5c6803329b020ca4ee33f\transformed\slidingpanelayout-1.2.0\res
+com.safetrace.safetraceapp-recyclerview-1.2.1-38 C:\Users\Soheib\.gradle\caches\8.13\transforms\ac119c07302b0bb0fd78521c3d2c5a93\transformed\recyclerview-1.2.1\res
+com.safetrace.safetraceapp-jetified-camera-camera2-1.3.2-39 C:\Users\Soheib\.gradle\caches\8.13\transforms\aea954ad469ba69de1ff98718cffd61f\transformed\jetified-camera-camera2-1.3.2\res
+com.safetrace.safetraceapp-lifecycle-livedata-2.10.0-40 C:\Users\Soheib\.gradle\caches\8.13\transforms\bafa4bc29f091fefc68163e12fda9662\transformed\lifecycle-livedata-2.10.0\res
+com.safetrace.safetraceapp-jetified-appcompat-resources-1.7.1-41 C:\Users\Soheib\.gradle\caches\8.13\transforms\c4af8f819942d5a5f8d223ea395cd30e\transformed\jetified-appcompat-resources-1.7.1\res
+com.safetrace.safetraceapp-jetified-profileinstaller-1.4.0-42 C:\Users\Soheib\.gradle\caches\8.13\transforms\c7d037c578a283d0b9f7c66220e610d9\transformed\jetified-profileinstaller-1.4.0\res
+com.safetrace.safetraceapp-coordinatorlayout-1.1.0-43 C:\Users\Soheib\.gradle\caches\8.13\transforms\ceab58ffb8cb306f7f84e207b27a1943\transformed\coordinatorlayout-1.1.0\res
+com.safetrace.safetraceapp-cardview-1.0.0-44 C:\Users\Soheib\.gradle\caches\8.13\transforms\d2cc35d22d3fdd4a319af2c4a311eefb\transformed\cardview-1.0.0\res
+com.safetrace.safetraceapp-jetified-annotation-experimental-1.4.1-45 C:\Users\Soheib\.gradle\caches\8.13\transforms\d38b9602f7bc07718a2c3f7403756b6a\transformed\jetified-annotation-experimental-1.4.1\res
+com.safetrace.safetraceapp-jetified-emoji2-1.3.0-46 C:\Users\Soheib\.gradle\caches\8.13\transforms\d87be64a3fb42fad76a0eedf254c8362\transformed\jetified-emoji2-1.3.0\res
+com.safetrace.safetraceapp-jetified-graphics-shapes-release-47 C:\Users\Soheib\.gradle\caches\8.13\transforms\dc418466431d670f54f8bf768d806fb4\transformed\jetified-graphics-shapes-release\res
+com.safetrace.safetraceapp-lifecycle-livedata-core-2.10.0-48 C:\Users\Soheib\.gradle\caches\8.13\transforms\dea22a411b9a3f150749b78ad2f67c69\transformed\lifecycle-livedata-core-2.10.0\res
+com.safetrace.safetraceapp-navigation-fragment-2.9.6-49 C:\Users\Soheib\.gradle\caches\8.13\transforms\e049d4dac79f2bf215a210ac4a42886d\transformed\navigation-fragment-2.9.6\res
+com.safetrace.safetraceapp-jetified-savedstate-ktx-1.4.0-50 C:\Users\Soheib\.gradle\caches\8.13\transforms\e450bb8c5d09e086a22f8bc3e45e55cc\transformed\jetified-savedstate-ktx-1.4.0\res
+com.safetrace.safetraceapp-room-runtime-2.6.1-51 C:\Users\Soheib\.gradle\caches\8.13\transforms\e5b1e5bf8d625680493fe74894752882\transformed\room-runtime-2.6.1\res
+com.safetrace.safetraceapp-core-1.17.0-52 C:\Users\Soheib\.gradle\caches\8.13\transforms\ea73ed605993fe898fada234dee8eca2\transformed\core-1.17.0\res
+com.safetrace.safetraceapp-jetified-tracing-1.2.0-53 C:\Users\Soheib\.gradle\caches\8.13\transforms\eaad6053179ea911006caee208784a88\transformed\jetified-tracing-1.2.0\res
+com.safetrace.safetraceapp-dynamicanimation-1.1.0-54 C:\Users\Soheib\.gradle\caches\8.13\transforms\f7832f237eaff1a8d5554cd2c9f23be5\transformed\dynamicanimation-1.1.0\res
+com.safetrace.safetraceapp-jetified-activity-ktx-1.8.0-55 C:\Users\Soheib\.gradle\caches\8.13\transforms\fdcd2a890d84a418c1ffba7bb2e92f35\transformed\jetified-activity-ktx-1.8.0\res
+com.safetrace.safetraceapp-pngs-56 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\generated\res\pngs\debug
+com.safetrace.safetraceapp-resValues-57 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\generated\res\resValues\debug
+com.safetrace.safetraceapp-updated_navigation_xml-58 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\generated\updated_navigation_xml\debug
+com.safetrace.safetraceapp-packageDebugResources-59 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.safetrace.safetraceapp-packageDebugResources-60 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.safetrace.safetraceapp-debug-61 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.safetrace.safetraceapp-debug-62 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\src\debug\res
+com.safetrace.safetraceapp-main-63 C:\Users\Soheib\Documents\SafeTrace final\SafeTrace\app\src\main\res

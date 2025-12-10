@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="safe_background">#121212</color>
+    <color name="safe_error">#CF6679</color>
+    <color name="safe_on_primary">#FFFFFF</color>
+    <color name="safe_on_secondary">#000000</color>
+    <color name="safe_on_surface">#E1E1E1</color>
+    <color name="safe_primary">#BB86FC</color>
+    <color name="safe_primary_variant">#3700B3</color>
+    <color name="safe_secondary">#FFD700</color>
+    <color name="safe_secondary_variant">#FFC107</color>
+    <color name="safe_surface">#1E1E1E</color>
+</resources>
